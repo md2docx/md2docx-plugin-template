@@ -92,11 +92,11 @@ If you find this useful:
 
 ## Variables
 
-### emojiPlugin()
+### emojiPlugin
 
 > `const` **emojiPlugin**: (`options?`: [`IEmojiPluginOptions`](-internal-.md#iemojipluginoptions)) => `IPlugin`
 
-Defined in: [index.ts:17](https://github.com/md2docx/md2docx-plugin-template/blob/79f419b5d818f3016889dad6b4c9a2aefcaeb4fa/lib/src/index.ts#L17)
+Defined in: [index.ts:17](https://github.com/md2docx/md2docx-plugin-template/blob/de7ed9a7fbaf24a3b2f36441bbf5261a8470b3e4/lib/src/index.ts#L17)
 
 This plugin adds support for emoji shortcodes (e.g., `:smile:`, `:rocket:`) in your Markdown-to-DOCX
 conversion pipeline. It replaces recognized emoji shortcodes with their corresponding Unicode
